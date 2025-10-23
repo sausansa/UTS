@@ -50,7 +50,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBCm6FsqqJCiaI3wSK0x7fUV6SOinFo4Jk',
+    apiKey: '',
     appId: '1:998081126365:android:bac7ed9c2b2c0ff0e9a034',
     messagingSenderId: '998081126365',
     projectId: 'questionnaire-c3312',
@@ -58,7 +58,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBKQek61W4Ra-Np10DPwP2urHk1IKttmu8',
+    apiKey: '',
     appId: '1:998081126365:ios:bbe9c05a75b3592be9a034',
     messagingSenderId: '998081126365',
     projectId: 'questionnaire-c3312',
