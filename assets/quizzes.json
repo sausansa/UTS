@@ -1,0 +1,669 @@
+{
+  "categories": [
+    {
+      "id": "fiqih",
+      "name": "Fiqih",
+      "description": "Kuis singkat tentang fiqih",
+      "quizzes": [
+        {
+          "id": "fiqih_q1",
+          "title": "Fiqih - Set 1",
+          "questions": [
+            {
+              "id": "f1",
+              "text": "Apa yang wajib dilakukan sebelum shalat?",
+              "options": [
+                {"id": "a", "text": "Mencuci tangan"},
+                {"id": "b", "text": "Berwudhu"},
+                {"id": "c", "text": "Membaca Al-Fatihah"},
+                {"id": "d", "text": "Mengusap kepala"}
+              ],
+              "answer": "b",
+              "explanation": "Sebelum shalat, yang wajib dilakukan adalah berwudhu untuk mensucikan diri."
+            },
+            {
+              "id": "f2",
+              "text": "Berapa rakaat shalat Subuh?",
+              "options": [
+                {"id": "a", "text": "2 rakaat sunnah + 2 fardhu"},
+                {"id": "b", "text": "2 rakaat fardhu"},
+                {"id": "c", "text": "4 rakaat fardhu"},
+                {"id": "d", "text": "3 rakaat"}
+              ],
+              "answer": "b",
+              "explanation": "Shalat Subuh terdiri dari 2 rakaat fardhu (ditambah 2 rakaat sunnah sebelum)."
+            },
+            {
+              "id": "f3",
+              "text": "Apa hukum puasa Ramadhan bagi muslim yang baligh dan sehat?",
+              "options": [
+                {"id": "a", "text": "Sunnah"},
+                {"id": "b", "text": "Fardhu"},
+                {"id": "c", "text": "Makruh"},
+                {"id": "d", "text": "Mubah"}
+              ],
+              "answer": "b",
+              "explanation": "Puasa Ramadhan hukumnya fardhu bagi setiap muslim yang baligh dan sehat."
+            },
+            {
+              "id": "f4",
+              "text": "Apa yang membatalkan wudhu?",
+              "options": [
+                {"id": "a", "text": "Tidur dalam posisi duduk tegak"},
+                {"id": "b", "text": "Buang angin"},
+                {"id": "c", "text": "Berjalan"},
+                {"id": "d", "text": "Membaca Al-Qur’an"}
+              ],
+              "answer": "b",
+              "explanation": "Buang angin termasuk hal yang membatalkan wudhu."
+            },
+            {
+              "id": "f5",
+              "text": "Apa hukum zakat bagi yang mampu?",
+              "options": [
+                {"id": "a", "text": "Sunnah"},
+                {"id": "b", "text": "Wajib"},
+                {"id": "c", "text": "Mubah"},
+                {"id": "d", "text": "Makruh"}
+              ],
+              "answer": "b",
+              "explanation": "Zakat hukumnya wajib bagi muslim yang telah mencapai nisab."
+            },
+            {
+              "id": "f6",
+              "text": "Apa syarat sah shalat?",
+              "options": [
+                {"id": "a", "text": "Menutup aurat"},
+                {"id": "b", "text": "Berjalan cepat"},
+                {"id": "c", "text": "Menghadap ke barat"},
+                {"id": "d", "text": "Membaca doa makan"}
+              ],
+              "answer": "a",
+              "explanation": "Menutup aurat adalah salah satu syarat sah shalat."
+            },
+            {
+              "id": "f7",
+              "text": "Apa hukum qadha shalat bagi yang tertinggal karena lupa?",
+              "options": [
+                {"id": "a", "text": "Tidak perlu diganti"},
+                {"id": "b", "text": "Wajib diganti segera"},
+                {"id": "c", "text": "Boleh diganti kapan saja"},
+                {"id": "d", "text": "Makruh diganti"}
+              ],
+              "answer": "b",
+              "explanation": "Shalat yang tertinggal karena lupa wajib segera diganti saat ingat."
+            },
+            {
+              "id": "f8",
+              "text": "Apa rukun Islam yang ketiga?",
+              "options": [
+                {"id": "a", "text": "Puasa"},
+                {"id": "b", "text": "Shalat"},
+                {"id": "c", "text": "Zakat"},
+                {"id": "d", "text": "Haji"}
+              ],
+              "answer": "c",
+              "explanation": "Rukun Islam ketiga adalah menunaikan zakat."
+            },
+            {
+              "id": "f9",
+              "text": "Apa yang harus dilakukan setelah berwudhu?",
+              "options": [
+                {"id": "a", "text": "Membaca doa setelah wudhu"},
+                {"id": "b", "text": "Langsung tidur"},
+                {"id": "c", "text": "Mengeringkan tangan"},
+                {"id": "d", "text": "Berjalan ke masjid"}
+              ],
+              "answer": "a",
+              "explanation": "Sunnah membaca doa setelah wudhu untuk menyempurnakan ibadah."
+            },
+            {
+              "id": "f10",
+              "text": "Apa hukum shalat berjamaah bagi laki-laki?",
+              "options": [
+                {"id": "a", "text": "Sunnah muakkadah"},
+                {"id": "b", "text": "Wajib kifayah"},
+                {"id": "c", "text": "Mubah"},
+                {"id": "d", "text": "Makruh"}
+              ],
+              "answer": "a",
+              "explanation": "Shalat berjamaah bagi laki-laki hukumnya sunnah muakkadah (sangat dianjurkan)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tafsir",
+      "name": "Tafsir",
+      "description": "Kuis singkat tentang tafsir ayat",
+      "quizzes": [
+        {
+          "id": "tafsir_q1",
+          "title": "Tafsir - Set 1",
+          "questions": [
+            {
+              "id": "t1",
+              "text": "Apa makna kata 'ayat' pada Al-Qur'an?",
+              "options": [
+                {"id": "a", "text": "Tanda atau bukti dari Allah"},
+                {"id": "b", "text": "Surat lengkap"},
+                {"id": "c", "text": "Bacaan wajib"},
+                {"id": "d", "text": "Doa khusus"}
+              ],
+              "answer": "a",
+              "explanation": "'Ayat' berarti tanda atau bukti dari Allah."
+            },
+            {
+              "id": "t2",
+              "text": "Tafsir berarti:",
+              "options": [
+                {"id": "a", "text": "Menjelaskan makna ayat"},
+                {"id": "b", "text": "Membaca ayat keras"},
+                {"id": "c", "text": "Menghafal ayat"},
+                {"id": "d", "text": "Menulis ayat"}
+              ],
+              "answer": "a",
+              "explanation": "Tafsir adalah ilmu yang menjelaskan makna ayat-ayat Al-Qur'an."
+            },
+            {
+              "id": "t3",
+              "text": "Siapa penafsir Al-Qur'an pertama kali di kalangan sahabat?",
+              "options": [
+                {"id": "a", "text": "Abu Hurairah"},
+                {"id": "b", "text": "Ibnu Abbas"},
+                {"id": "c", "text": "Umar bin Khattab"},
+                {"id": "d", "text": "Ali bin Abi Thalib"}
+              ],
+              "answer": "b",
+              "explanation": "Ibnu Abbas dikenal sebagai sahabat ahli tafsir."
+            },
+            {
+              "id": "t4",
+              "text": "Apa arti tafsir bil ma'tsur?",
+              "options": [
+                {"id": "a", "text": "Menafsirkan dengan logika"},
+                {"id": "b", "text": "Menafsirkan dengan riwayat"},
+                {"id": "c", "text": "Menafsirkan dengan mimpi"},
+                {"id": "d", "text": "Menafsirkan dengan tafakur"}
+              ],
+              "answer": "b",
+              "explanation": "Tafsir bil ma’tsur menggunakan riwayat sahih dari Rasul dan sahabat."
+            },
+            {
+              "id": "t5",
+              "text": "Apa nama tafsir karya Imam Jalaluddin al-Mahalli dan as-Suyuthi?",
+              "options": [
+                {"id": "a", "text": "Tafsir al-Mishbah"},
+                {"id": "b", "text": "Tafsir al-Jalalain"},
+                {"id": "c", "text": "Tafsir Ibnu Katsir"},
+                {"id": "d", "text": "Tafsir at-Thabari"}
+              ],
+              "answer": "b",
+              "explanation": "Tafsir al-Jalalain ditulis oleh dua ulama besar: al-Mahalli dan as-Suyuthi."
+            },
+            {
+              "id": "t6",
+              "text": "Surat pertama yang turun adalah?",
+              "options": [
+                {"id": "a", "text": "Al-Baqarah"},
+                {"id": "b", "text": "Al-Fatihah"},
+                {"id": "c", "text": "Al-‘Alaq"},
+                {"id": "d", "text": "An-Nas"}
+              ],
+              "answer": "c",
+              "explanation": "Surat Al-‘Alaq ayat 1-5 adalah wahyu pertama."
+            },
+            {
+              "id": "t7",
+              "text": "Surat apa yang disebut sebagai 'jantung Al-Qur’an'?",
+              "options": [
+                {"id": "a", "text": "Al-Kahfi"},
+                {"id": "b", "text": "Yasin"},
+                {"id": "c", "text": "Ar-Rahman"},
+                {"id": "d", "text": "Al-Ikhlas"}
+              ],
+              "answer": "b",
+              "explanation": "Surat Yasin disebut jantung Al-Qur’an karena kandungannya yang komprehensif."
+            },
+            {
+              "id": "t8",
+              "text": "Berapa jumlah surat dalam Al-Qur’an?",
+              "options": [
+                {"id": "a", "text": "113"},
+                {"id": "b", "text": "114"},
+                {"id": "c", "text": "115"},
+                {"id": "d", "text": "112"}
+              ],
+              "answer": "b",
+              "explanation": "Al-Qur’an terdiri dari 114 surat."
+            },
+            {
+              "id": "t9",
+              "text": "Surat terakhir yang diturunkan menurut banyak ulama adalah?",
+              "options": [
+                {"id": "a", "text": "Al-Maidah"},
+                {"id": "b", "text": "An-Nashr"},
+                {"id": "c", "text": "Al-Baqarah"},
+                {"id": "d", "text": "At-Taubah"}
+              ],
+              "answer": "b",
+              "explanation": "Surat An-Nashr diyakini sebagai wahyu terakhir yang turun secara lengkap."
+            },
+            {
+              "id": "t10",
+              "text": "Siapa yang disebut 'Asbabun Nuzul'?",
+              "options": [
+                {"id": "a", "text": "Sebab turunnya ayat"},
+                {"id": "b", "text": "Nama surat"},
+                {"id": "c", "text": "Jenis tafsir"},
+                {"id": "d", "text": "Nama sahabat"}
+              ],
+              "answer": "a",
+              "explanation": "Asbabun Nuzul berarti sebab turunnya ayat Al-Qur’an."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "siroh",
+      "name": "Siroh",
+      "description": "Kuis singkat tentang perjalanan hidup Nabi Muhammad SAW",
+      "quizzes": [
+        {
+          "id": "siroh_q1",
+          "title": "Siroh - Set 1",
+          "questions": [
+            {
+              "id": "s1",
+              "text": "Siapa nama ayah Nabi Muhammad SAW?",
+              "options": [
+                {"id": "a", "text": "Abdullah"},
+                {"id": "b", "text": "Abu Thalib"},
+                {"id": "c", "text": "Abdul Muthalib"},
+                {"id": "d", "text": "Hamzah"}
+              ],
+              "answer": "a",
+              "explanation": "Ayah Nabi Muhammad SAW bernama Abdullah bin Abdul Muthalib."
+            },
+            {
+              "id": "s2",
+              "text": "Di mana Nabi Muhammad SAW lahir?",
+              "options": [
+                {"id": "a", "text": "Madinah"},
+                {"id": "b", "text": "Thaif"},
+                {"id": "c", "text": "Mekkah"},
+                {"id": "d", "text": "Syam"}
+              ],
+              "answer": "c",
+              "explanation": "Beliau lahir di kota Mekkah pada tahun Gajah."
+            },
+            {
+              "id": "s3",
+              "text": "Siapa ibu susu Nabi Muhammad SAW?",
+              "options": [
+                {"id": "a", "text": "Halimah As-Sa’diyah"},
+                {"id": "b", "text": "Aminah"},
+                {"id": "c", "text": "Khadijah"},
+                {"id": "d", "text": "Fatimah"}
+              ],
+              "answer": "a",
+              "explanation": "Halimah As-Sa’diyah menjadi ibu susu Nabi."
+            },
+            {
+              "id": "s4",
+              "text": "Kapan Nabi Muhammad SAW diangkat menjadi Rasul?",
+              "options": [
+                {"id": "a", "text": "Usia 30 tahun"},
+                {"id": "b", "text": "Usia 40 tahun"},
+                {"id": "c", "text": "Usia 25 tahun"},
+                {"id": "d", "text": "Usia 50 tahun"}
+              ],
+              "answer": "b",
+              "explanation": "Beliau diangkat menjadi Rasul pada usia 40 tahun."
+            },
+            {
+              "id": "s5",
+              "text": "Siapa istri pertama Nabi Muhammad SAW?",
+              "options": [
+                {"id": "a", "text": "Aisyah"},
+                {"id": "b", "text": "Hafsah"},
+                {"id": "c", "text": "Khadijah"},
+                {"id": "d", "text": "Zainab"}
+              ],
+              "answer": "c",
+              "explanation": "Khadijah binti Khuwailid adalah istri pertama beliau."
+            },
+            {
+              "id": "s6",
+              "text": "Apa nama gua tempat Nabi menerima wahyu pertama?",
+              "options": [
+                {"id": "a", "text": "Gua Hira"},
+                {"id": "b", "text": "Gua Tsur"},
+                {"id": "c", "text": "Gua Uhud"},
+                {"id": "d", "text": "Gua Badar"}
+              ],
+              "answer": "a",
+              "explanation": "Wahyu pertama turun di Gua Hira."
+            },
+            {
+              "id": "s7",
+              "text": "Peristiwa hijrah terjadi dari Mekkah ke ...?",
+              "options": [
+                {"id": "a", "text": "Yaman"},
+                {"id": "b", "text": "Madinah"},
+                {"id": "c", "text": "Syam"},
+                {"id": "d", "text": "Thaif"}
+              ],
+              "answer": "b",
+              "explanation": "Nabi berhijrah dari Mekkah ke Madinah."
+            },
+            {
+              "id": "s8",
+              "text": "Apa nama tahun wafatnya Khadijah dan Abu Thalib?",
+              "options": [
+                {"id": "a", "text": "Tahun Kesedihan"},
+                {"id": "b", "text": "Tahun Gajah"},
+                {"id": "c", "text": "Tahun Hijrah"},
+                {"id": "d", "text": "Tahun Haji Wada"}
+              ],
+              "answer": "a",
+              "explanation": "Dikenal sebagai Tahun Kesedihan (Aamul Huzn)."
+            },
+            {
+              "id": "s9",
+              "text": "Apa peristiwa besar saat Isra' Mi'raj?",
+              "options": [
+                {"id": "a", "text": "Perintah shalat lima waktu"},
+                {"id": "b", "text": "Perintah zakat"},
+                {"id": "c", "text": "Perintah puasa"},
+                {"id": "d", "text": "Perintah haji"}
+              ],
+              "answer": "a",
+              "explanation": "Dalam peristiwa Isra’ Mi’raj, Nabi menerima perintah shalat lima waktu."
+            },
+            {
+              "id": "s10",
+              "text": "Kapan Nabi Muhammad SAW wafat?",
+              "options": [
+                {"id": "a", "text": "Tahun 10 H"},
+                {"id": "b", "text": "Tahun 11 H"},
+                {"id": "c", "text": "Tahun 9 H"},
+                {"id": "d", "text": "Tahun 8 H"}
+              ],
+              "answer": "b",
+              "explanation": "Beliau wafat pada tahun 11 Hijriyah di Madinah."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqidah",
+      "name": "Aqidah",
+      "description": "Kuis singkat tentang keyakinan dan keimanan dalam Islam",
+      "quizzes": [
+        {
+          "id": "aqidah_q1",
+          "title": "Aqidah - Set 1",
+          "questions": [
+            {
+              "id": "aq1",
+              "text": "Apa arti kata 'Aqidah'?",
+              "options": [
+                {"id": "a", "text": "Ibadah"},
+                {"id": "b", "text": "Keyakinan"},
+                {"id": "c", "text": "Perbuatan"},
+                {"id": "d", "text": "Hukum"}
+              ],
+              "answer": "b",
+              "explanation": "Aqidah berarti keyakinan yang tertanam dalam hati."
+            },
+            {
+              "id": "aq2",
+              "text": "Rukun iman ada berapa?",
+              "options": [
+                {"id": "a", "text": "5"},
+                {"id": "b", "text": "6"},
+                {"id": "c", "text": "7"},
+                {"id": "d", "text": "10"}
+              ],
+              "answer": "b",
+              "explanation": "Rukun iman ada 6, termasuk iman kepada Allah, malaikat, kitab, rasul, hari akhir, dan takdir."
+            },
+            {
+              "id": "aq3",
+              "text": "Apa yang dimaksud iman kepada qadha dan qadar?",
+              "options": [
+                {"id": "a", "text": "Percaya pada malaikat"},
+                {"id": "b", "text": "Percaya bahwa semua sudah ditentukan Allah"},
+                {"id": "c", "text": "Percaya kepada hari kiamat"},
+                {"id": "d", "text": "Percaya kepada kitab Allah"}
+              ],
+              "answer": "b",
+              "explanation": "Qadha dan qadar berarti ketentuan Allah atas segala sesuatu."
+            },
+            {
+              "id": "aq4",
+              "text": "Siapa Tuhan yang wajib disembah?",
+              "options": [
+                {"id": "a", "text": "Malaikat"},
+                {"id": "b", "text": "Nabi"},
+                {"id": "c", "text": "Allah"},
+                {"id": "d", "text": "Manusia"}
+              ],
+              "answer": "c",
+              "explanation": "Hanya Allah yang berhak disembah."
+            },
+            {
+              "id": "aq5",
+              "text": "Apa kitab suci yang diturunkan kepada Nabi Muhammad SAW?",
+              "options": [
+                {"id": "a", "text": "Taurat"},
+                {"id": "b", "text": "Injil"},
+                {"id": "c", "text": "Zabur"},
+                {"id": "d", "text": "Al-Qur’an"}
+              ],
+              "answer": "d",
+              "explanation": "Al-Qur’an adalah kitab suci umat Islam yang diturunkan kepada Nabi Muhammad SAW."
+            },
+            {
+              "id": "aq6",
+              "text": "Apa arti iman kepada malaikat?",
+              "options": [
+                {"id": "a", "text": "Percaya bahwa malaikat itu ciptaan Allah"},
+                {"id": "b", "text": "Percaya malaikat adalah manusia"},
+                {"id": "c", "text": "Percaya malaikat bisa berdosa"},
+                {"id": "d", "text": "Percaya malaikat memiliki hawa nafsu"}
+              ],
+              "answer": "a",
+              "explanation": "Iman kepada malaikat berarti yakin bahwa mereka adalah makhluk Allah yang taat dan tidak berdosa."
+            },
+            {
+              "id": "aq7",
+              "text": "Apa fungsi iman dalam kehidupan seorang muslim?",
+              "options": [
+                {"id": "a", "text": "Menjadikan hidup tenang dan terarah"},
+                {"id": "b", "text": "Membuat sombong"},
+                {"id": "c", "text": "Menjauh dari ibadah"},
+                {"id": "d", "text": "Tidak berpengaruh"}
+              ],
+              "answer": "a",
+              "explanation": "Iman menjadikan hidup seorang muslim tenang dan terarah."
+            },
+            {
+              "id": "aq8",
+              "text": "Apa arti la ilaha illallah?",
+              "options": [
+                {"id": "a", "text": "Tiada Tuhan selain Allah"},
+                {"id": "b", "text": "Muhammad utusan Allah"},
+                {"id": "c", "text": "Allah Maha Besar"},
+                {"id": "d", "text": "Allah Maha Pengasih"}
+              ],
+              "answer": "a",
+              "explanation": "La ilaha illallah artinya Tiada Tuhan selain Allah."
+            },
+            {
+              "id": "aq9",
+              "text": "Siapa rasul terakhir dalam Islam?",
+              "options": [
+                {"id": "a", "text": "Isa AS"},
+                {"id": "b", "text": "Musa AS"},
+                {"id": "c", "text": "Muhammad SAW"},
+                {"id": "d", "text": "Ibrahim AS"}
+              ],
+              "answer": "c",
+              "explanation": "Nabi Muhammad SAW adalah penutup para nabi (Khatamun Nabiyyin)."
+            },
+            {
+              "id": "aq10",
+              "text": "Iman tanpa amal disebut ...?",
+              "options": [
+                {"id": "a", "text": "Iman kuat"},
+                {"id": "b", "text": "Iman lemah"},
+                {"id": "c", "text": "Iman palsu"},
+                {"id": "d", "text": "Iman sempurna"}
+              ],
+              "answer": "b",
+              "explanation": "Iman tanpa amal menunjukkan lemahnya keimanan seseorang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hadis",
+      "name": "Hadis",
+      "description": "Kuis singkat tentang hadis-hadis Nabi Muhammad SAW",
+      "quizzes": [
+        {
+          "id": "hadis_q1",
+          "title": "Hadis - Set 1",
+          "questions": [
+            {
+              "id": "h1",
+              "text": "Apa arti kata hadis?",
+              "options": [
+                {"id": "a", "text": "Perkataan, perbuatan, dan persetujuan Nabi"},
+                {"id": "b", "text": "Buku tafsir"},
+                {"id": "c", "text": "Cerita sahabat"},
+                {"id": "d", "text": "Tulisan ulama"}
+              ],
+              "answer": "a",
+              "explanation": "Hadis mencakup perkataan, perbuatan, dan persetujuan Nabi SAW."
+            },
+            {
+              "id": "h2",
+              "text": "Siapa penyusun kitab Shahih Bukhari?",
+              "options": [
+                {"id": "a", "text": "Imam Muslim"},
+                {"id": "b", "text": "Imam Bukhari"},
+                {"id": "c", "text": "Imam Abu Dawud"},
+                {"id": "d", "text": "Imam Tirmidzi"}
+              ],
+              "answer": "b",
+              "explanation": "Kitab Shahih Bukhari disusun oleh Imam Bukhari."
+            },
+            {
+              "id": "h3",
+              "text": "Apa arti istilah sanad?",
+              "options": [
+                {"id": "a", "text": "Isi hadis"},
+                {"id": "b", "text": "Rangkaian perawi hadis"},
+                {"id": "c", "text": "Penjelasan hadis"},
+                {"id": "d", "text": "Tempat hadis ditemukan"}
+              ],
+              "answer": "b",
+              "explanation": "Sanad adalah rantai perawi hadis yang menyampaikan dari Nabi hingga penulis."
+            },
+            {
+              "id": "h4",
+              "text": "Apa arti istilah matan?",
+              "options": [
+                {"id": "a", "text": "Teks atau isi hadis"},
+                {"id": "b", "text": "Nama perawi"},
+                {"id": "c", "text": "Jenis sanad"},
+                {"id": "d", "text": "Waktu periwayatan"}
+              ],
+              "answer": "a",
+              "explanation": "Matan adalah teks atau isi hadis yang disampaikan."
+            },
+            {
+              "id": "h5",
+              "text": "Hadis yang paling sahih disebut?",
+              "options": [
+                {"id": "a", "text": "Hadis dhaif"},
+                {"id": "b", "text": "Hadis maudhu"},
+                {"id": "c", "text": "Hadis shahih"},
+                {"id": "d", "text": "Hadis hasan"}
+              ],
+              "answer": "c",
+              "explanation": "Hadis shahih adalah hadis yang paling kuat dan sahih sanadnya."
+            },
+            {
+              "id": "h6",
+              "text": "Apa fungsi hadis dalam Islam?",
+              "options": [
+                {"id": "a", "text": "Menjelaskan isi Al-Qur’an"},
+                {"id": "b", "text": "Menggantikan Al-Qur’an"},
+                {"id": "c", "text": "Menambah hukum baru tanpa dasar"},
+                {"id": "d", "text": "Sebagai cerita hiburan"}
+              ],
+              "answer": "a",
+              "explanation": "Hadis berfungsi menjelaskan dan memperinci isi Al-Qur’an."
+            },
+            {
+              "id": "h7",
+              "text": "Apa nama kitab hadis karya Imam Muslim?",
+              "options": [
+                {"id": "a", "text": "Sunan Abu Dawud"},
+                {"id": "b", "text": "Shahih Muslim"},
+                {"id": "c", "text": "Sunan Tirmidzi"},
+                {"id": "d", "text": "Musnad Ahmad"}
+              ],
+              "answer": "b",
+              "explanation": "Kitab Shahih Muslim merupakan karya Imam Muslim bin Hajjaj."
+            },
+            {
+              "id": "h8",
+              "text": "Apa arti hadis qudsi?",
+              "options": [
+                {"id": "a", "text": "Hadis yang bersumber dari Allah, tapi bukan Al-Qur’an"},
+                {"id": "b", "text": "Hadis tentang perang"},
+                {"id": "c", "text": "Hadis lemah"},
+                {"id": "d", "text": "Hadis buatan"}
+              ],
+              "answer": "a",
+              "explanation": "Hadis qudsi adalah hadis yang maknanya dari Allah, tetapi disampaikan dengan lafaz Nabi."
+            },
+            {
+              "id": "h9",
+              "text": "Berapa kitab hadis utama yang dikenal dengan Kutubus Sittah?",
+              "options": [
+                {"id": "a", "text": "5"},
+                {"id": "b", "text": "6"},
+                {"id": "c", "text": "7"},
+                {"id": "d", "text": "8"}
+              ],
+              "answer": "b",
+              "explanation": "Kutubus Sittah berarti enam kitab hadis utama dalam Islam."
+            },
+            {
+              "id": "h10",
+              "text": "Apa manfaat mempelajari hadis?",
+              "options": [
+                {"id": "a", "text": "Mengetahui sunnah Nabi dan mengamalkannya"},
+                {"id": "b", "text": "Menambah koleksi buku"},
+                {"id": "c", "text": "Untuk lomba saja"},
+                {"id": "d", "text": "Tidak ada manfaatnya"}
+              ],
+              "answer": "a",
+              "explanation": "Mempelajari hadis membantu kita meneladani sunnah Nabi SAW."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
